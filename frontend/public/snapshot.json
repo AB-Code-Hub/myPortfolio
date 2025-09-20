@@ -1,0 +1,18 @@
+[
+  {
+    "_id": "68c81afa3ab3a022e86bbe00",
+    "title": "My Project",
+    "description": "This is a test project created via the API.",
+    "imageUrl": "https://res.cloudinary.com/hbaworks/image/upload/v1758032395/knieqz1nsfpfpyw094i3.jpg",
+    "tags": [
+      "Node.js",
+      "Express",
+      "MongoDB"
+    ],
+    "liveLink": "https://example.com",
+    "githubLink": "https://github.com",
+    "createdAt": "2025-09-15T13:56:10.035Z",
+    "updatedAt": "2025-09-16T14:20:03.613Z",
+    "__v": 0
+  }
+]
